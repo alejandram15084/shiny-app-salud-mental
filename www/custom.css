@@ -1,0 +1,146 @@
+/* Responsivo */
+@media (max-width: 768px){
+.sortable-container { 
+  flex-direction: column; }
+}
+
+
+
+/* ----- HEADER  --------
+/* Título principal */
+.header-title{
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 10px;
+}
+
+.main-title {
+  font-size: 26px;
+  font-weight: bold; 
+  color: black; 
+}
+
+/* Subtítulo */
+.header-title .sub-title {
+  font-size: 14px;
+  color: #555555; 
+}
+
+
+
+
+/* ----- SIDEBAR --------
+/* ---- Sidebar activo ---- */
+.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link.active, .sidebar-light-primary .nav-sidebar>.nav-item>.nav-link.active {
+    background-color: black;
+    color: #fff;
+}
+
+
+
+
+
+/* ----- BOTONES PRINCIPALES --------
+/* Contenedor general de las pestañas */
+.tabs-container {
+  background: #ffffff;      
+  border-radius: 30px;     
+  padding: 8px 16px;       
+  display: flex;     
+  justify-content: space-evenly;
+  align-items: ;: center;  
+  width: 100%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+  margin: 10px;
+}
+
+/* Botones estilo pildoras */
+.tab-pill {
+  background: transparent;   
+  border: none;              
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.tab-pill:hover {
+  background: #f2f2f2;
+}
+
+/* Activo */
+.tab-pill.active {
+  background: #e5e5e5;  
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+/* ----- KPIS --------
+/* Tarjeta KPI */
+.metric-card {
+  flex: 1 1 calc(20% - 20px); /* 5 tarjetas por fila*/
+  min-width: 200px;
+  background: linear-gradient(135deg, #f9fafb, #ffffff);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: all 0.25s ease;
+  border: 1px solid #eee;
+}
+
+/* Hover */
+.metric-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.metric-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+/* Valor KPI */
+.metric-value {
+  font-size: 30px;
+  font-weight: 700;
+  color: black
+  margin: 8px 0;
+}
+
+/* Subtítulo opcional */
+.metric-subtitle {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Contenedor de KPIS*/
+.sortable-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* espacio entre tarjetas */
+  justify-content: space-between;
+  padding: 0.5%;
+}
+
+/* ---- Contenedor de filtros ---- */
+.card-primary:not(.card-outline)>.card-header {
+    background-color: black ;
+}
+
+
+
+
